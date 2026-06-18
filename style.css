@@ -1,0 +1,163 @@
+body{
+    background-image: url("food.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    border: 8px solid greenyellow;
+    margin: 0;
+}
+
+/* Heading Section */
+
+#heading{
+    display:flex;
+    justify-content:space-between;
+    padding:40px;
+}
+
+#heading-1,
+#heading-2,
+#heading-3{
+    background:black;
+    color:white;
+    border:6px solid red;
+    border-radius:30px;
+    text-align:center;
+    font-style:italic;
+}
+
+#heading-1{
+    width:320px;
+    padding:20px;
+}
+
+#heading-2{
+    width:500px;
+    height:70px;
+    padding-top:20px;
+    margin-top:20px;
+}
+
+#heading-3{
+    width:320px;
+    padding:20px;
+}
+
+.h1,.h2,.h3{
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* Offer + Register */
+
+#excoffer{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    margin-top:20px;
+}
+
+#offer{
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:#48b8b8;
+    border:8px solid gray;
+    text-align:center;
+    padding-top:90px;
+    box-sizing:border-box;
+    font-style:italic;
+}
+
+.p1{
+    font-size:28px;
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.p2{
+    font-size:24px;
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.p3{
+    font-size:20px;
+    font-weight:bold;
+}
+
+#regoffer{
+    width:500px;
+    border:6px dashed red;
+    text-align:center;
+}
+
+#regh1{
+    color:red;
+}
+
+.form-details{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.details,
+.date{
+    width:180px;
+    height:25px;
+}
+
+#click,
+#reset{
+    padding:5px 10px;
+}
+
+/* Menu Heading */
+
+#menu{
+    width:400px;
+    margin:40px auto;
+    background:black;
+    color:white;
+    border:6px solid red;
+    border-radius:30px;
+    text-align:center;
+    font-size:40px;
+    font-style:italic;
+    padding:15px;
+}
+
+/* Menu Cards */
+
+.menu1,
+.menu2{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top:40px;
+}
+
+.box1,
+.box2{
+    width:320px;
+    background:#18dfe0;
+    border:3px solid green;
+    border-radius:30px;
+    text-align:center;
+}
+
+.food{
+    color:darkblue;
+}
+
+.box1 ul,
+.box2 ul{
+    text-align:left;
+    padding-left:90px;
+    color:darkblue;
+    font-size:20px;
+    line-height:1.5;
+}
+body{
+    background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+    background-size: cover;
+}
